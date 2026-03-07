@@ -1,4 +1,3 @@
-*.iml
 .gradle
 /local.properties
 /.idea/caches
@@ -7,9 +6,36 @@
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
-.DS_Store
 /build
 /captures
 .externalNativeBuild
 .cxx
+
+# Gradle - файлы сборки
+build/
+.gradle/
+
+# Android Studio - файлы проекта и настройки
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea_modules/
+
+# Локальные настройки (пути к SDK)
 local.properties
+
+# Отладочные ключи (debug keystore)
+*.jks
+*.keystore
+!debug.keystore
+
+# Временные файлы и кэш
+*.class
+*.apk
+*.aar
+*.aab
+*.dex
+*.log
+*.tmp
+.DS_Store
