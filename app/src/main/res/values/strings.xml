@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Vk Education</string>
+    <string name="EnterText">Введите текст</string>
+    <string name="OpenSecondActivity">Открыть вторую Activity</string>
+    <string name="CallToFriend">Позвонить другу</string>
+    <string name="ShareText">Поделиться текстом</string>
 </resources>
